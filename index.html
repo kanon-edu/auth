@@ -86,7 +86,7 @@
 
         // إرجاع المستخدم للموقع الذي أتى منه
         const params = new URLSearchParams(window.location.search);
-        const redirectUrl = params.get('redirect') || 'https://github.io';
+        const redirectUrl = params.get('redirect') || 'https://kanon-edu.github.io/kanon/';
         window.location.href = redirectUrl;
       } else {
         errorBox.textContent = data.message;
