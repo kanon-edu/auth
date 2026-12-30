@@ -407,7 +407,7 @@
   </main>
 
   <script>
-    const AUTH_API_URL = "YOUR_APPS_SCRIPT_URL";
+    const AUTH_API_URL = "https://script.google.com/macros/s/AKfycbxaQMLJAxfwo6lXotoDfwpff7AeMLTXuiwMFA0dLEkJ7ubIVGxXgvVxpD-pbz0cYYjRdA/exec";
     let isRegister = false;
 
     const form = document.getElementById('auth-form');
@@ -478,7 +478,7 @@
           localStorage.setItem('kanon_user', JSON.stringify(data.user));
 
           const params = new URLSearchParams(window.location.search);
-          const redirectUrl = params.get('redirect') || '../';
+          const redirectUrl = params.get('redirect') || 'https://kanon-edu.github.io/kanon/';
           window.location.href = redirectUrl;
         } else {
           errorBox.textContent = data.message;
